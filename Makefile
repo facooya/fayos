@@ -1,6 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
-#
-# Copyright 2025-2026 Facooya and Fanone Facooya
+# Maintained by Facooya and Fanone Facooya, 2025-2026
 
 # config
 FAYOS_IMG = ./build/fayos.img
@@ -93,7 +91,6 @@ $(SRCS_LIB)
 # objects
 OBJS_KERN = $(SRCS_GROUP_KERN:%.s=./build/%.o)
 
-# { command
 all: $(FAYOS_IMG)
 
 $(FAYOS_IMG): $(BOOT_BIN) $(KERN_BIN) | ./build/
@@ -128,4 +125,3 @@ clean:
 clean_all: clean
 	find ./build/ -name "*.img" -delete
 	find ./build/ -type d -empty -delete
-# }

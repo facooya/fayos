@@ -71,4 +71,4 @@ More options `bochs --help`. And more run commands document default location `/u
 
 ---
 
-> Authors 2025-2026 Facooya and Fanone Facooya
+> Maintained by Facooya and Fanone Facooya, 2025-2026

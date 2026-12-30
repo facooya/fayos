@@ -230,4 +230,4 @@ Start([Setup]) --> End([Disk writed])
 
 ---
 
-> Authors 2025-2026 Facooya and Fanone Facooya
+> Maintained by Facooya and Fanone Facooya, 2025-2026

@@ -134,4 +134,5 @@ More directory structure in `docs/`. Examples: `docs/kern/README.md` and find **
 
 ---
 
-> Fayos is "FAcooYa Operating System"
+> FAYOS: FAcooYa Operating System
+> Maintained by Facooya and Fanone Facooya, 2025-2026

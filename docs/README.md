@@ -55,7 +55,6 @@ Examples:
 | `Makefile` | Build for Fayos |
 | `LICENSE` | License for Fayos |
 | `AUTHORS` | Authors for Fayos |
-| `NOTICE` | Notice for license |
 | `.gitattributes` | Attributes for git |
 | `.gitignore` | Ignore files to upload |
 
@@ -145,4 +144,4 @@ Examples:
 
 ---
 
-> Authors 2025-2026 Facooya and Fanone Facooya
+> Maintained by Facooya and Fanone Facooya, 2025-2026

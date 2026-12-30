@@ -160,4 +160,4 @@ Start([Setup]) --> A[Disable scan] --> B[Get scancode set] --> C[Enable scan] --
 
 ---
 
-> Authors 2025-2026 Facooya and Fanone Facooya
+> Maintained by Facooya and Fanone Facooya, 2025-2026
