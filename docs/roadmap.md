@@ -9,6 +9,7 @@
 
 ## TODO
 - more date format
+- Forbidden to open VGA extension.
 
 ---
 
